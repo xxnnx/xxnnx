@@ -1,19 +1,16 @@
-## Hi there 👋
-<img width="1920" height="1080" alt="jimmy" src="https://github.com/user-attachments/assets/c250f45e-844f-46e8-abe8-0c6800084b19" />
+<h1 align="center"> 🐙 xxn / coder </h1>
 
-
-
-<!--
-**xxnnx/xxnnx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <br>
+    <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=rust" height="48" alt="Rust" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" />
+  </br>
+  <br>
+    <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" /> &nbsp;&nbsp;
+    <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" />
+  </br>
+</p>
