@@ -1,5 +1,3 @@
-<h1 align="center"> 🐙 xxn / coder </h1>
-
 <p align="center">
   <br>
     <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" /> &nbsp;&nbsp;
