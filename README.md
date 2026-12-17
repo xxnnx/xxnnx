@@ -1,4 +1,7 @@
 ## Hi there 👋
+<img width="1920" height="1080" alt="jimmy" src="https://github.com/user-attachments/assets/c250f45e-844f-46e8-abe8-0c6800084b19" />
+
+
 
 <!--
 **xxnnx/xxnnx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
