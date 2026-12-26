@@ -1,13 +1,25 @@
 <p align="center">
-  <br>
-    <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" /> &nbsp;
-    <img src="https://skillicons.dev/icons?i=rust" height="48" alt="Rust" /> &nbsp;
-    <img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" /> &nbsp;
-    <img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" /> &nbsp;
-  <!-- </br>
-  <br> -->
-    <!-- <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" /> &nbsp;&nbsp; -->
-    <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" /> &nbsp;
-    <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" /> &nbsp;
-  </br>
+  <img src="https://skillicons.dev/icons?i=git,rust,cpp,java,postgres,postman" height="48" alt="Git, Rust, C++, Java, PostgreSQL, Postman" />
 </p>
+
+<br />
+
+<h3 align="center">Сейчас работаю над</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="140">
+      <a href="https://github.com/xxnnx/Jimmy">
+        <img src="https://github.com/user-attachments/assets/0cb0e361-4912-46c0-a3df-1968ad69c1e2" alt="Джимми" width="96" />
+      </a>
+    </td>
+    <td width="420">
+      <h3><a href="https://github.com/xxnnx/Jimmy">Джимми</a></h3>
+      Трекер цен на Ozon, Wildberries и в Летуаль.<br />
+      <i>Ты отвернёшься. Джимми — нет.</i><br /><br />
+      <img src="https://img.shields.io/badge/Tauri-e11d48?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+      <img src="https://img.shields.io/badge/Rust-e11d48?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/SQLite-e11d48?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    </td>
+  </tr>
+</table>
