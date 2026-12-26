@@ -23,3 +23,9 @@
     </td>
   </tr>
 </table>
+
+<br />
+
+### Другие проекты
+
+- [**larpPC**](https://github.com/xxnnx/larpPC) — веб-сайт, моя часть — backend · `Java` `Spring Boot` `PostgreSQL`
