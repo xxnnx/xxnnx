@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,rust,cpp,java,spring,postgres,postman" height="48" alt="Git, Rust, C++, Java, PostgreSQL, Postman" />
-</p>
-
-<br />
+<img width="1280" height="320" alt="banner (1)" src="https://github.com/user-attachments/assets/8e26ef8d-d762-4b86-b959-7241aef3b45c" />
 
 <h3 align="center">Сейчас работаю над</h3>
 
