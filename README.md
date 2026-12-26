@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,rust,cpp,java,postgres,postman" height="48" alt="Git, Rust, C++, Java, PostgreSQL, Postman" />
+  <img src="https://skillicons.dev/icons?i=git,rust,cpp,java,spring,postgres,postman" height="48" alt="Git, Rust, C++, Java, PostgreSQL, Postman" />
 </p>
 
 <br />
@@ -26,6 +26,9 @@
 
 <br />
 
-### Другие проекты
+<h4 align="center">Другие проекты</h4>
 
-- [**larpPC**](https://github.com/xxnnx/larpPC) — веб-сайт, моя часть — backend · `Java` `Spring Boot` `PostgreSQL`
+<p align="center">
+  <a href="https://github.com/xxnnx/larpPC"><b>larpPC</b></a> — веб-сайт, моя часть — backend<br />
+  <sub>Java · Spring Boot · PostgreSQL</sub>
+</p>
