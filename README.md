@@ -24,10 +24,10 @@
 </table>
 
 <div align="center">
-  <h4><br><br>Другие проекты</h4>
+  <h4><br><br>Другие проекты:</h4>
   <p>
     <a href="https://github.com/xxnnx/larpPC"><b>larpPC</b></a><br />
-    Веб-сайт, моя часть — backend.<br />
+    web. (backend)<br />
     <sub>Java · Spring Boot · PostgreSQL</sub>
   </p>
 </div>
